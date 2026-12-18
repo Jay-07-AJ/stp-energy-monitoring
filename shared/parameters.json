@@ -1,0 +1,641 @@
+{
+  "categories": [
+    {
+      "id": "voltage",
+      "name": "Voltage Monitoring",
+      "order": 1
+    },
+    {
+      "id": "current",
+      "name": "Current Monitoring",
+      "order": 2
+    },
+    {
+      "id": "power",
+      "name": "Power Monitoring",
+      "order": 3
+    },
+    {
+      "id": "power_factor",
+      "name": "Power Factor",
+      "order": 4
+    },
+    {
+      "id": "frequency",
+      "name": "Frequency",
+      "order": 5
+    },
+    {
+      "id": "energy",
+      "name": "Energy Monitoring",
+      "order": 6
+    },
+    {
+      "id": "power_quality",
+      "name": "Power Quality",
+      "order": 7
+    }
+  ],
+  "parameters": [
+    {
+      "key": "v1n",
+      "name": "Phase R\u2013Neutral Voltage",
+      "short": "VRN",
+      "unit": "V",
+      "category": "voltage",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#DC3D3D",
+      "description": "RMS voltage from phase R to neutral.",
+      "valid": [
+        0,
+        1000
+      ],
+      "nominal": 230,
+      "thresholds": {
+        "warningMin": 207,
+        "warningMax": 253,
+        "criticalMin": 198,
+        "criticalMax": 264
+      }
+    },
+    {
+      "key": "v2n",
+      "name": "Phase Y\u2013Neutral Voltage",
+      "short": "VYN",
+      "unit": "V",
+      "category": "voltage",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#D4A017",
+      "description": "RMS voltage from phase Y to neutral.",
+      "valid": [
+        0,
+        1000
+      ],
+      "nominal": 230,
+      "thresholds": {
+        "warningMin": 207,
+        "warningMax": 253,
+        "criticalMin": 198,
+        "criticalMax": 264
+      }
+    },
+    {
+      "key": "v3n",
+      "name": "Phase B\u2013Neutral Voltage",
+      "short": "VBN",
+      "unit": "V",
+      "category": "voltage",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#2F6FED",
+      "description": "RMS voltage from phase B to neutral.",
+      "valid": [
+        0,
+        1000
+      ],
+      "nominal": 230,
+      "thresholds": {
+        "warningMin": 207,
+        "warningMax": 253,
+        "criticalMin": 198,
+        "criticalMax": 264
+      }
+    },
+    {
+      "key": "v12",
+      "name": "R\u2013Y Voltage",
+      "short": "VRY",
+      "unit": "V",
+      "category": "voltage",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#0B6E6A",
+      "description": "Voltage between phase R and phase Y.",
+      "valid": [
+        0,
+        1200
+      ],
+      "nominal": 400,
+      "thresholds": {
+        "warningMin": 360,
+        "warningMax": 440,
+        "criticalMin": 340,
+        "criticalMax": 460
+      }
+    },
+    {
+      "key": "v23",
+      "name": "Y\u2013B Voltage",
+      "short": "VYB",
+      "unit": "V",
+      "category": "voltage",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#14919B",
+      "description": "Voltage between phase Y and phase B.",
+      "valid": [
+        0,
+        1200
+      ],
+      "nominal": 400,
+      "thresholds": {
+        "warningMin": 360,
+        "warningMax": 440,
+        "criticalMin": 340,
+        "criticalMax": 460
+      }
+    },
+    {
+      "key": "v31",
+      "name": "B\u2013R Voltage",
+      "short": "VBR",
+      "unit": "V",
+      "category": "voltage",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#486581",
+      "description": "Voltage between phase B and phase R.",
+      "valid": [
+        0,
+        1200
+      ],
+      "nominal": 400,
+      "thresholds": {
+        "warningMin": 360,
+        "warningMax": 440,
+        "criticalMin": 340,
+        "criticalMax": 460
+      }
+    },
+    {
+      "key": "i1",
+      "name": "Phase R Current",
+      "short": "IR",
+      "unit": "A",
+      "category": "current",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#DC3D3D",
+      "description": "RMS current in phase R.",
+      "valid": [
+        0,
+        5000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 80,
+        "criticalMin": null,
+        "criticalMax": 120
+      }
+    },
+    {
+      "key": "i2",
+      "name": "Phase Y Current",
+      "short": "IY",
+      "unit": "A",
+      "category": "current",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#D4A017",
+      "description": "RMS current in phase Y.",
+      "valid": [
+        0,
+        5000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 80,
+        "criticalMin": null,
+        "criticalMax": 120
+      }
+    },
+    {
+      "key": "i3",
+      "name": "Phase B Current",
+      "short": "IB",
+      "unit": "A",
+      "category": "current",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#2F6FED",
+      "description": "RMS current in phase B.",
+      "valid": [
+        0,
+        5000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 80,
+        "criticalMin": null,
+        "criticalMax": 120
+      }
+    },
+    {
+      "key": "neutral_current",
+      "name": "Neutral Current",
+      "short": "IN",
+      "unit": "A",
+      "category": "current",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#64748B",
+      "description": "Current in the neutral conductor, marked N.",
+      "valid": [
+        0,
+        5000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 20,
+        "criticalMin": null,
+        "criticalMax": 40
+      }
+    },
+    {
+      "key": "total_kw",
+      "name": "Total Active Power",
+      "short": "P",
+      "unit": "kW",
+      "category": "power",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "area",
+      "color": "#087E83",
+      "description": "Three-phase total active power. Phase-wise kW is not provided.",
+      "valid": [
+        -10000,
+        10000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 60,
+        "criticalMin": null,
+        "criticalMax": 90
+      }
+    },
+    {
+      "key": "total_kva",
+      "name": "Total Apparent Power",
+      "short": "S",
+      "unit": "kVA",
+      "category": "power",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#21B6C7",
+      "description": "Three-phase total apparent power. Phase-wise kVA is not provided.",
+      "valid": [
+        0,
+        10000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 75,
+        "criticalMin": null,
+        "criticalMax": 110
+      }
+    },
+    {
+      "key": "total_kvar",
+      "name": "Total Reactive Power",
+      "short": "Q",
+      "unit": "kVAr",
+      "category": "power",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#E6A23C",
+      "description": "Three-phase total reactive power. Phase-wise kVAr is not provided.",
+      "valid": [
+        -10000,
+        10000
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": -40,
+        "warningMax": 40,
+        "criticalMin": -70,
+        "criticalMax": 70
+      }
+    },
+    {
+      "key": "average_pf",
+      "name": "Average Power Factor",
+      "short": "PF",
+      "unit": "",
+      "category": "power_factor",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#16A36A",
+      "description": "Average three-phase power factor reported by the meter.",
+      "valid": [
+        -1,
+        1
+      ],
+      "nominal": 0.95,
+      "thresholds": {
+        "warningMin": 0.9,
+        "warningMax": null,
+        "criticalMin": 0.8,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "pf1",
+      "name": "Phase R Power Factor",
+      "short": "PFR",
+      "unit": "",
+      "category": "power_factor",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#DC3D3D",
+      "description": "Power factor of phase R.",
+      "valid": [
+        -1,
+        1
+      ],
+      "nominal": 0.95,
+      "thresholds": {
+        "warningMin": 0.9,
+        "warningMax": null,
+        "criticalMin": 0.8,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "pf2",
+      "name": "Phase Y Power Factor",
+      "short": "PFY",
+      "unit": "",
+      "category": "power_factor",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#D4A017",
+      "description": "Power factor of phase Y.",
+      "valid": [
+        -1,
+        1
+      ],
+      "nominal": 0.95,
+      "thresholds": {
+        "warningMin": 0.9,
+        "warningMax": null,
+        "criticalMin": 0.8,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "pf3",
+      "name": "Phase B Power Factor",
+      "short": "PFB",
+      "unit": "",
+      "category": "power_factor",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#2F6FED",
+      "description": "Power factor of phase B.",
+      "valid": [
+        -1,
+        1
+      ],
+      "nominal": 0.95,
+      "thresholds": {
+        "warningMin": 0.9,
+        "warningMax": null,
+        "criticalMin": 0.8,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "frequency",
+      "name": "Supply Frequency",
+      "short": "F",
+      "unit": "Hz",
+      "category": "frequency",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#102A43",
+      "description": "Supply frequency. Indian grid nominal is 50 Hz.",
+      "valid": [
+        40,
+        70
+      ],
+      "nominal": 50,
+      "thresholds": {
+        "warningMin": 49.5,
+        "warningMax": 50.5,
+        "criticalMin": 49.0,
+        "criticalMax": 51.0
+      }
+    },
+    {
+      "key": "total_kwh",
+      "name": "Total Active Energy",
+      "short": "kWh",
+      "unit": "kWh",
+      "category": "energy",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": true,
+      "chart": "line",
+      "color": "#087E83",
+      "description": "Cumulative active energy register. Interval consumption is the difference between readings.",
+      "valid": [
+        0,
+        1000000000.0
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": null,
+        "criticalMin": null,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "total_kvah",
+      "name": "Total Apparent Energy",
+      "short": "kVAh",
+      "unit": "kVAh",
+      "category": "energy",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": true,
+      "chart": "line",
+      "color": "#14919B",
+      "description": "Cumulative apparent energy register.",
+      "valid": [
+        0,
+        1000000000.0
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": null,
+        "criticalMin": null,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "total_kvarh",
+      "name": "Total Reactive Energy",
+      "short": "kVArh",
+      "unit": "kVArh",
+      "category": "energy",
+      "precision": 3,
+      "calculated": false,
+      "cumulative": true,
+      "chart": "line",
+      "color": "#E6A23C",
+      "description": "Cumulative reactive energy register.",
+      "valid": [
+        0,
+        1000000000.0
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": null,
+        "criticalMin": null,
+        "criticalMax": null
+      }
+    },
+    {
+      "key": "average_voltage_thd",
+      "name": "Average Voltage THD",
+      "short": "THD avg",
+      "unit": "%",
+      "category": "power_quality",
+      "precision": 2,
+      "calculated": true,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#D64545",
+      "description": "Calculated as (THD R + THD Y + THD B) / 3 when all three phase readings are present. A missing phase is never treated as zero.",
+      "valid": [
+        0,
+        100
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 5,
+        "criticalMin": null,
+        "criticalMax": 8
+      }
+    },
+    {
+      "key": "thd_v1n",
+      "name": "Voltage THD Phase R",
+      "short": "THD R",
+      "unit": "%",
+      "category": "power_quality",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#DC3D3D",
+      "description": "Total harmonic distortion of the phase R to neutral voltage.",
+      "valid": [
+        0,
+        100
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 5,
+        "criticalMin": null,
+        "criticalMax": 8
+      }
+    },
+    {
+      "key": "thd_v2n",
+      "name": "Voltage THD Phase Y",
+      "short": "THD Y",
+      "unit": "%",
+      "category": "power_quality",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#D4A017",
+      "description": "Total harmonic distortion of the phase Y to neutral voltage.",
+      "valid": [
+        0,
+        100
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 5,
+        "criticalMin": null,
+        "criticalMax": 8
+      }
+    },
+    {
+      "key": "thd_v3n",
+      "name": "Voltage THD Phase B",
+      "short": "THD B",
+      "unit": "%",
+      "category": "power_quality",
+      "precision": 2,
+      "calculated": false,
+      "cumulative": false,
+      "chart": "line",
+      "color": "#2F6FED",
+      "description": "Total harmonic distortion of the phase B to neutral voltage.",
+      "valid": [
+        0,
+        100
+      ],
+      "nominal": null,
+      "thresholds": {
+        "warningMin": null,
+        "warningMax": 5,
+        "criticalMin": null,
+        "criticalMax": 8
+      }
+    }
+  ]
+}
